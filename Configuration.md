@@ -6,7 +6,7 @@ There is a table with the available EFSMs (Extended Finite State Machines) displ
 
 The state of each of the machines can be changed, this determines if the analysis is performed and the corresponding recommendations are received.
 
-![](https://www.dropbox.com/sh/aiismcasp1ucete/AAAjtxSxzcrnnuAmZOuwB3pca?dl=1)
+![](https://www.dropbox.com/s/ljxb6qpcdzmjm4m/Config_2.PNG?dl=1)
 
 The name, description and text of the recommendation can also be modified, as well as the threshold value (if applicable) as required. 
 
