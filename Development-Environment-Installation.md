@@ -50,7 +50,7 @@ Edit the config.js file which is in the config folder of the project.
    `node_modules/.bin/sequelize db:seed:all`
 4. Set enviroment variable (development, production or test):\
    In Windows :\
-   `SET NODE_ENV=production`
+   `SET NODE_ENV=production`\
    In Linux :\
    `export NODE_ENV=production`
 5. Start the tool:\
