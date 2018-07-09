@@ -46,8 +46,8 @@ Edit the config.js file which is in the config folder of the project.
 2. install the packages required using yarn:\
    `$ yarn install`
 3. Populate database.
-   The first time is indispensable to populate the database with the machines description, for this run the command:\
-   `node_modules/.bin/sequelize db:seed:all`
+   Just for the first time is indispensable to populate the database with the machines description, for this run the command:\
+   `yarn run seeds:up`
 4. Set enviroment variable (development, production or test):\
    In Windows :\
    `SET NODE_ENV=production`\
