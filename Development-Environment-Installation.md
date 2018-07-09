@@ -48,7 +48,12 @@ Edit the config.js file which is in the config folder of the project.
 3. Populate database.
    The first time is indispensable to populate the database with the machines description, for this run the command:\
    `node_modules/.bin/sequelize db:seed:all`
-4. Start the tool:\
+4. Set enviroment variable (development, production or test):\
+   In Windows :\
+   `SET NODE_ENV=production`
+   In Linux :\
+   `export NODE_ENV=production`
+5. Start the tool:\
    `yarn run start`
-5. Registration.\
+6. Registration.\
    Once the tool is running it can be registered into the Measure platform. 
