@@ -3,7 +3,7 @@ Node.js is cross-platform meaning that Mint can work on Windows, OSX and Linux.
 For that, the tool requires the installation of: Node.js, MySQL and Yarn.
 Mint requires Node.js 8.9.0 or above, the installation of a MySQL database, Redis and Yarn.
 ## NodeJs Installation
-* Download Node.js 0.9.0 or above (includes npm) : https://nodejs.org/en/download/
+* Download Node.js 8.9.0 or above (includes npm) : https://nodejs.org/en/download/
 * Install Node.js 
 
 ## MySQL Installation
