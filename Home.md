@@ -1,5 +1,5 @@
 # User Documentation
-* [Registration into the MEASURE Platform](https://github.com/ersilva/Mint/wiki/Registration)
+* [Registration into MEASURE Platform](https://github.com/ersilva/Mint/wiki/Registration)
 * [Configuration](https://github.com/ersilva/Mint/wiki/Configuration)
 * [Recommendations visualization](https://github.com/ersilva/Mint/wiki/Visualization)
 # Developers Documentation
