@@ -6,16 +6,16 @@ Once the tool is running it can be registered into the Measure platform.
 
 * Access to the configuration tab of the project page configuration and click on _Add Analysis tool_
 
-  ![](https://www.dropbox.com/s/xsywl3dfmc1lwxb/AddTool_1%281%29.png?dl=1)
+  ![](https://github.com/ersilva/Mint/blob/master/public/images/AddTool_1.png)
 
 * Mint should be visible in the list of analysis tools to activate.\
 Click on _Add Mint Tool_.
 
-  ![](https://www.dropbox.com/s/jp6la552cn44dps/AddTool_2%281%29.png?dl=1)
+  ![](https://github.com/ersilva/Mint/blob/master/public/images/AddTool_2.png)
 
 * If Mint was added successfully you should see it in the list of available analysis tools with the status _Service Available_ in green.
   A tab should also appear in the configuration menu and an option in the Project Menu with the name Mint.
 
-  ![](https://www.dropbox.com/s/zareyf032a27vkt/AddTool_3%281%29.png?dl=1)
+  ![](https://github.com/ersilva/Mint/blob/master/public/images/AddTool_3.png)
 
 Now the tools are ready to be configured and used.
